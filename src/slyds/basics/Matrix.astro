@@ -2,7 +2,7 @@
 import Prism from '/src/utils/Prism.astro'
 ---
 
-<slyd id="matrix">
+<slyd id="matrix" class="lg-gap">
   <h2>Matrix</h2>
   <demo-stage>
     <Prism lang='css' code={`
@@ -14,7 +14,7 @@ import Prism from '/src/utils/Prism.astro'
         scroll-snap-align: center;
       }
     `}/>
-    <slyd-scrollport class="both snap-both snap-stop">
+    <slyd-scrollport class="both snap-both">
       {[...Array(12)].map(() => ( 
         <div></div> 
       ))}
