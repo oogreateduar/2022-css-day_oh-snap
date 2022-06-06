@@ -1,0 +1,15 @@
+#in-view-scrollport {
+  & > * {
+    transition: 
+      opacity 3s ease,
+      border-radius 1s ease;
+  }
+
+  & > :not(.in-view) {
+    opacity: .1;
+  }
+
+  & > .in-view {
+    border-radius: 50%;
+  }
+}
